@@ -1,0 +1,4 @@
+method,status,feasible,weekly_cost,avg_daily_calories,avg_daily_protein,calorie_dev_pct,protein_shortfall_pct,carb_dev_pct,fat_dev_pct,avg_nutrition_dev_pct,total_cook_time_min,unique_recipes,runtime_s
+MILP (min cost),OPTIMAL,True,30.76,1706.5,85.1,6.58,14.85,45.19,21.75,22.09,610.0,11,8.08
+Goal Programming (balanced weights),OPTIMAL,True,44.77,1639.2,104.6,8.93,0.12,7.46,5.79,5.57,720.0,13,157.06
+Greedy (day-by-day),FEASIBLE,True,31.39,1743.3,84.9,8.04,15.08,41.99,24.75,22.46,655.0,12,0.07
